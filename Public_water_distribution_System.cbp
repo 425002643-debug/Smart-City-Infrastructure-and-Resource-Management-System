@@ -35,6 +35,7 @@
 		<Unit filename="asset.h" />
 		<Unit filename="bst.h" />
 		<Unit filename="common.h" />
+		<Unit filename="graph.h" />
 		<Unit filename="hash_table.h" />
 		<Unit filename="main.cpp" />
 		<Unit filename="request_heap.h" />
