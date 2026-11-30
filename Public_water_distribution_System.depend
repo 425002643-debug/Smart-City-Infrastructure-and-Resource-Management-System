@@ -1,4 +1,58 @@
 # depslib dependency file v1.0
-1743445502 source:c:\users\aspire\downloads\smart city infrastracture\public_water_distribution_system\main.cpp
+1796035057 source:c:\users\aspire\downloads\smart city infrastracture\public_water_distribution_system\main.cpp
+	"common.h"
+	"bst.h"
+	"hash_table.h"
+	"request_heap.h"
+	"graph.h"
+	"sorting.h"
+	<algorithm>
+	<cctype>
+	<chrono>
+	<iomanip>
 	<iostream>
+	<limits>
+	<string>
+	<utility>
+	<vector>
+
+1796031557 c:\users\aspire\downloads\smart city infrastracture\public_water_distribution_system\common.h
+	<string>
+
+1796033629 c:\users\aspire\downloads\smart city infrastracture\public_water_distribution_system\bst.h
+	"asset.h"
+	<iostream>
+	<iomanip>
+	<string>
+	<vector>
+
+1796033575 c:\users\aspire\downloads\smart city infrastracture\public_water_distribution_system\asset.h
+	"common.h"
+
+1796033680 c:\users\aspire\downloads\smart city infrastracture\public_water_distribution_system\hash_table.h
+	"asset.h"
+	<cmath>
+	<iostream>
+	<vector>
+
+1796033888 c:\users\aspire\downloads\smart city infrastracture\public_water_distribution_system\request_heap.h
+	<iostream>
+	<vector>
+	<string>
+	<utility>
+
+1796034001 c:\users\aspire\downloads\smart city infrastracture\public_water_distribution_system\graph.h
+	<algorithm>
+	<queue>
+	<string>
+	<unordered_map>
+	<unordered_set>
+	<vector>
+
+1796034137 c:\users\aspire\downloads\smart city infrastracture\public_water_distribution_system\sorting.h
+	"common.h"
+	<algorithm>
+	<cctype>
+	<string>
+	<vector>
 
