@@ -44,8 +44,8 @@ To design and to implement a C++ Public Water Distribution Management System tha
 | Mier, Ronamae | Asset Index Lead (BST & Hash Table) |
 | Serdenia, Sheayla Rihanna A. | Request Heap Lead (Binary Heap) |
 | De Pedro, Precious Mae M. | Route Lead (Graph & BFS) |
-| Cunanan, Jhoey | Integration Lead (Main Program, Menu, & Sorting) |
-| Quintela, Nicole M. | QA / Documentation Lead (Testing and Documentation) |
+| Cunanan, Jhoey | Integration Lead (Menu & Sorting) |
+| Quintela, Nicole M. | QA / Documentation Lead (Testing and Documentation & Main Program) |
 
   
 
